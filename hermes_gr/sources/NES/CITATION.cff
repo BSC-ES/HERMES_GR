@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "NES - NetCDF for Earth Science"
+authors:
+  - family-names: Tena
+    given-names: "Carles"
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    website: "https://www.bsc.es/tena-carles"
+    orcid: "https://orcid.org/0000-0002-5768-6758"
+
+  - family-names: Gehlen
+    given-names: "Johanna"
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    website: "https://www.bsc.es/gehlen-johanna"
+    orcid: "https://orcid.org/0009-0000-8323-9997"
+
+  - family-names: Rizza
+    given-names: "Luca"
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    website: "https://www.bsc.es/es/rizza-luca"
+    orcid: "https://orcid.org/0009-0009-5105-9129"
+
+  - family-names: "Vilanova Cortezón"
+    given-names: "Alba"
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    website: "https://albavilanova.github.io/"
+    orcid: "https://orcid.org/0000-0001-8059-2285"
+
+  - family-names: "Piñero-Megías"
+    given-names: "Carmen"
+    affiliation: "Barcelona Supercomputing Center (BSC-CNS)"
+    website: "https://respire.bsc.es/respire"
+    orcid: "https://orcid.org/0009-0001-6737-0407"
+
+version: "1.3.11"
+doi: "10.5281/zenodo.24716144"
+date-released: "2026-12-01"
+url: "https://github.com/BSC-ES/NES"
+license: "Apache-2.0"
+abstract: >-
+  NES (NetCDF for Earth Science) is an open-source Python library for reading,
+  creating, writing and processing NetCDF datasets in Earth science. It
+  provides a consistent interface for structured grids and point data, with
+  domain decomposition for parallel I/O and numerical operations using MPI.
+  NES includes tools for working with geographic and projected grids,
+  horizontal interpolation, cell geometry and model-specific NetCDF output
+  formats. It is designed to support efficient processing of distributed
+  datasets while preserving their spatial and temporal metadata. NES is
+  developed by the Barcelona Supercomputing Center's Earth Sciences Department
+  and is used by other BSC-ES software, including HERMES_GR. The software is
+  distributed under the Apache License 2.0.
+keywords:
+  - "Earth science"
+  - "NetCDF"
+  - "MPI"
+  - "Python"
